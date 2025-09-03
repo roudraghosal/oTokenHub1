@@ -1,4 +1,4 @@
-# PoolTogether dApp
+## PoolTogether dApp
 
 A modern React dApp for interacting with PoolTogether protocol, featuring MetaMask wallet connection, deposit functionality, odds calculation, leaderboard data from The Graph, and NFT badge minting.
 
