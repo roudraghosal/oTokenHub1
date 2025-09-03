@@ -133,4 +133,4 @@ Navigate to `http://localhost:3000`
 
 ---
 
-**Built with ❤️ for the DeFi community**
+
